@@ -607,6 +607,10 @@
     expansion: Molecular Glue-based proteolysis targeting chimera
     refs:
     - https://www.nature.com/articles/s41467-026-75333-w
+  - name: RIMTAC
+    expansion: RIPK1-Mediated Targeting Chimera
+    refs:
+    - https://pubs.acs.org/doi/10.1021/acs.jmedchem.6c00897
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
