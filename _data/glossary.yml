@@ -585,6 +585,10 @@
     expansion: Genetically-encoded protein fusions analogous to PROTACs
     refs:
     - https://www.biorxiv.org/content/10.64898/2026.07.16.738859v1
+  - name: ClSupTAC
+    expansion: Click-activated Supramolecular TArgeting Chimeras
+    refs:
+    - https://onlinelibrary.wiley.com/doi/10.1002/anie.2233329
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
