@@ -8,11 +8,6 @@
 # display    Only for a meeting with no announced dates: leave `start` empty
 #            and give the three date-block strings literally. An empty sort key
 #            always sorts last (see sort.js), which is why TBA stays at the end.
-- name: TPD & Induced Proximity Summit
-  venue: Boston, MA
-  url: https://proteindegradation.com/
-  start: '2026-10-26'
-  end: '2026-10-29'
 - name: SMART Symposium on Targeted Protein Degradation
   venue: Cloud Park International Conference Center, Shenzhen, China
   url: https://symposia.smart.org.cn/sym/event/FutureEvents/20250909001.html
