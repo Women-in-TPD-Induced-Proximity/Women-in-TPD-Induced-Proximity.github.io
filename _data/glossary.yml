@@ -597,6 +597,10 @@
     expansion: GPCR–TfR1 targeting chimeras
     refs:
     - https://www.nature.com/articles/s41586-026-11088-0
+  - name: KAT-TCIP
+    expansion: Lysine acetyltransferase-based transcriptional/epigenetic chemical inducers of proximity
+    refs:
+    - https://www.cell.com/cell/abstract/S0092-8674(26)00757-9
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
