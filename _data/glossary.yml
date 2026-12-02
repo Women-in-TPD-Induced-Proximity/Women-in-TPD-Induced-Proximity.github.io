@@ -593,6 +593,10 @@
     expansion: Golgi targeting chimera
     refs:
     - https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cbic.70593
+  - name: GTAC
+    expansion: GPCR–TfR1 targeting chimeras
+    refs:
+    - https://www.nature.com/articles/s41586-026-11088-0
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
