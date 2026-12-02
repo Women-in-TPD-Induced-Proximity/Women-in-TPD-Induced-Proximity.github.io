@@ -135,7 +135,7 @@
     highlight: TAC
     expansion: Catalytic Lysosome Targeting Chimera
     refs:
-    - https://www.science.org/doi/10.1126/science.adx5094
+    - https://www.biorxiv.org/content/10.1101/2025.01.12.632472v1.full
   - name: CLIPTAC
     highlight: TAC
     expansion: Intracellular Click-Formed PROTAC
