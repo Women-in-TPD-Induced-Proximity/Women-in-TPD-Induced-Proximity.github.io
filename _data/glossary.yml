@@ -581,6 +581,10 @@
     expansion: Peptide-based phosphorylation targeting chimera
     refs:
     - https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77265
+  - name: BioPROTAC
+    expansion: Genetically-encoded protein fusions analogous to PROTACs
+    refs:
+    - https://www.biorxiv.org/content/10.64898/2026.07.16.738859v1
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
