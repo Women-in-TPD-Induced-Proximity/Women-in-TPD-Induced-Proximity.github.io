@@ -317,11 +317,6 @@
     expansion: Semiconducting polymer backbone PROTAC
     refs:
     - https://pubmed.ncbi.nlm.nih.gov/34927316/
-  - name: OGTAC
-    highlight: TAC
-    expansion: Organelle-Targeting Chimeras
-    refs:
-    - https://www.nature.com/articles/s41392-022-01243-0
   - name: OGT-TAC
     highlight: TAC
     expansion: O-GlcNAcylation-Targeting Chimeras
