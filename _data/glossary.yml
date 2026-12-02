@@ -130,7 +130,7 @@
     highlight: TAC
     expansion: Bypassing E3 Targeting Chimera
     refs:
-    - https://www.biorxiv.org/content/10.1101/2024.01.20.576376v1.full
+    - https://doi.org/10.1021/acs.jmedchem.5c00485
   - name: CataLYTAC
     highlight: TAC
     expansion: Catalytic Lysosome Targeting Chimera
