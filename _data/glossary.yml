@@ -163,7 +163,7 @@
     highlight: TAC
     expansion: Domain-ALTeration Chimeras
     refs:
-    - https://www.biorxiv.org/content/10.64898/2026.04.24.720638v1
+    - https://www.nature.com/articles/s41586-026-11262-4
   - name: DD-CIP
     expansion: DNA Damage Chemical Inducers of Proximity
     refs:
