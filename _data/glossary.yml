@@ -536,7 +536,7 @@
     highlight: TAC
     expansion: TRIM21 Targeting Chimera
     refs:
-    - https://www.nature.com/articles/s41467-025-61818-7
+    - https://doi.org/10.1016/j.cell.2024.10.015
   - name: TRIP
     expansion: Transcriptional/Remodeling chemical Inducers of Proximity
     refs:
