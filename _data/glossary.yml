@@ -617,6 +617,10 @@
     expansion: Tumour-associated proximity antigens
     refs:
     - https://www.nature.com/articles/s41586-026-11003-7
+  - name: TICTAC
+    expansion: Tumor immune cell targeting chimera
+    refs:
+    - https://www.nature.com/articles/s41589-026-02258-2
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
