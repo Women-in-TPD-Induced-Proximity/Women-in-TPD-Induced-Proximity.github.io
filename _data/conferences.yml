@@ -8,11 +8,6 @@
 # display    Only for a meeting with no announced dates: leave `start` empty
 #            and give the three date-block strings literally. An empty sort key
 #            always sorts last (see sort.js), which is why TBA stays at the end.
-- name: AACR Drug Discovery and Development (D3)
-  venue: Sheraton Boston Hotel, Boston, MA
-  url: https://www.aacr.org/meeting/aacr-d3-2026/program/
-  start: '2026-07-21'
-  end: '2026-07-24'
 - name: Discovery on Target
   venue: Boston, MA
   url: https://www.discoveryontarget.com/
