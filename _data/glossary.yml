@@ -406,7 +406,7 @@
     highlight: TAC
     expansion: Ribonuclease Targeting Chimera
     refs:
-    - https://www.cell.com/cell-chemical-biology/fulltext/S2451-9456(19)30246-6
+    - https://pubs.acs.org/doi/10.1021/jacs.8b01233
   - name: RIPTAC
     highlight: TAC
     expansion: Regulated Induced Proximity Targeting Chimera
