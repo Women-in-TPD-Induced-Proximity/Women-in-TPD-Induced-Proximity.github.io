@@ -577,6 +577,10 @@
     expansion: Bacteria Proteolysis Targeting Chimera
     refs:
     - https://www.cell.com/cell/fulltext/S0092-8674(22)00593-1
+  - name: BioPhosTAC
+    expansion: Peptide-based phosphorylation targeting chimera
+    refs:
+    - https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77265
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
