@@ -297,7 +297,7 @@
   - name: MGI
     expansion: Molecular Glue Inhibitor
   - name: MoDE
-    expansion: Molecular Degraders of Extracellular proteins
+    expansion: Molecular Degraders of Extracellular proteins via ASGPR
     refs:
     - https://www.nature.com/articles/s41589-021-00851-1
   - name: Molecular Glue Degrader
