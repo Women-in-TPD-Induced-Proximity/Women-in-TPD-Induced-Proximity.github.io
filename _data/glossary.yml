@@ -25,9 +25,8 @@
     refs:
     - https://www.pnas.org/doi/full/10.1073/pnas.141230798
   - name: Molecular Glue
-    expansion: (IAA/Auxin:TIR1)
     refs:
-    - https://www.nature.com/articles/nature05731
+    - https://www.sciencedirect.com/science/article/abs/pii/0092867492901589
   - name: Degronomid
     expansion: Bifunctional that recruits CRBN
     refs:
