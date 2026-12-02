@@ -573,6 +573,10 @@
     expansion: 14-3-3 molecular glue stabilizers
     refs:
     - https://doi.org/10.1021/jacs.8b11658
+  - name: BacPROTAC
+    expansion: Bacteria Proteolysis Targeting Chimera
+    refs:
+    - https://www.cell.com/cell/fulltext/S0092-8674(22)00593-1
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
