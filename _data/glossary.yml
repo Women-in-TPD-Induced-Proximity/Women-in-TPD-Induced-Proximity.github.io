@@ -605,6 +605,10 @@
     expansion: Ligand-inducible affinity-directed protein missile
     refs:
     - https://www.sciencedirect.com/science/article/pii/S2451945620302361
+  - name: Metabolite Glue
+    expansion: Purine nucleotide molecular glue
+    refs:
+    - https://www.nature.com/articles/s41586-026-10790-3
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
