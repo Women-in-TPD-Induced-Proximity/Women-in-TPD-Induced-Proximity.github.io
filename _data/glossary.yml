@@ -565,6 +565,10 @@
     expansion: Viral E3 Pan-essential removing targeting chimera
     refs:
     - https://www.cell.com/cell-chemical-biology/abstract/S2451-9456(25)00034-0
+  - name: 14-3-3 Protein:Protein Stabilizer
+    expansion: Fusicoccin glue
+    refs:
+    - https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-313X.1997.12020441.x
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
