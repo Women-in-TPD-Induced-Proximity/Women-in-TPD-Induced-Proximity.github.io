@@ -601,6 +601,10 @@
     expansion: Lysine acetyltransferase-based transcriptional/epigenetic chemical inducers of proximity
     refs:
     - https://www.cell.com/cell/abstract/S0092-8674(26)00757-9
+  - name: L-AdPROM
+    expansion: Ligand-inducible affinity-directed protein missile
+    refs:
+    - https://www.sciencedirect.com/science/article/pii/S2451945620302361
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
