@@ -609,6 +609,10 @@
     expansion: Purine nucleotide molecular glue
     refs:
     - https://www.nature.com/articles/s41586-026-10790-3
+  - name: MGPROTAC
+    expansion: Molecular Glue-based proteolysis targeting chimera
+    refs:
+    - https://www.nature.com/articles/s41467-026-75333-w
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
