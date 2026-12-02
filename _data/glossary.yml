@@ -611,6 +611,8 @@
     expansion: RIPK1-Mediated Targeting Chimera
     refs:
     - https://pubs.acs.org/doi/10.1021/acs.jmedchem.6c00897
+  - name: SELFTAC®
+    expansion: Self-assembling targeting chimera
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
