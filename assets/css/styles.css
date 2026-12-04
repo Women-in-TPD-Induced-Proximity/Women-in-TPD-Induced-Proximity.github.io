@@ -566,6 +566,27 @@ code {
 .team-links a:hover { color: var(--navy); text-decoration: underline; }
 
 /* ----- dictac ----- */
+/* timeline graphic (white artwork, framed as a card on the cream page) */
+.dic-timeline { margin: 0 0 36px; }
+.dic-timeline > a {
+  display: block;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  cursor: zoom-in;
+  transition: box-shadow .15s;
+}
+.dic-timeline > a:hover { box-shadow: var(--shadow); }
+.dic-timeline img { display: block; width: 100%; height: auto; }
+.dic-timeline figcaption {
+  margin-top: 8px;
+  font-size: .875rem;
+  color: var(--muted);
+  text-align: right;
+}
+
 /* search */
 .dic-tools { margin-bottom: 26px; }
 .dic-search {
