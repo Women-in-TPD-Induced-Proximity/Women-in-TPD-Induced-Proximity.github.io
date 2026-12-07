@@ -621,6 +621,10 @@
     expansion: Tumor immune cell targeting chimera
     refs:
     - https://www.nature.com/articles/s41589-026-02258-2
+  - name: RotaTAC
+    expansion: Rotaxane‐Shielded PROTAC
+    refs:
+    - https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79120
 - title: Induced-proximity concepts
   blurb: The vocabulary behind the modalities.
   terms:
