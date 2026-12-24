@@ -12,6 +12,238 @@
 # categories      One or more slugs from pub_categories.yml. First one leads.
 # links           label + href; label is the visible text ("Paper", "Preprint").
 # Newest first — the authored order is what a no-JS visitor sees.
+- date: '2026-12-18'
+  date_precision: day
+  title: Next-Generation VHL Ligands with Improved Properties and Affinity
+  journal: bioRxiv preprint
+  lead_author: Matute
+  authors: Judith Matute et al.
+  affiliation: CeTPD Dundee
+  categories:
+  - clinical
+  links:
+  - label: Preprint
+    href: https://www.biorxiv.org/content/10.64898/2026.12.16.774631v1
+  why: Improved VHL recruiters could help overcome molecular property limitations associated with VHL-based degraders, particularly in oral drug discovery.
+  advance: Development of a higher-affinity VHL ligand with one fewer hydrogen-bond donor, providing a potentially improved starting point for degrader design.
+  tags:
+  - VHL
+  - E3 Ligase Ligands
+  - Hydrogen-Bond Donors
+  - Oral Properties
+- date: '2026-12-16'
+  date_precision: day
+  title: FlexID Enables Direct-Contact Mapping of Protein Interactions
+  journal: Nature
+  lead_author: Ting
+  authors: Alice Ting and colleagues
+  affiliation: Stanford University
+  categories:
+  - induced-proximity
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s41586-026-11398-3
+  why: Provides a new approach for identifying and characterizing native and compound-induced protein interactions, supporting mechanistic studies of induced proximity.
+  advance: Development of FlexID, a direct-contact labeling method for probing protein interactions.
+  tags:
+  - FlexID
+  - Protein Interactions
+  - Chemical Biology
+  - Proximity Mapping
+- date: '2026-12-15'
+  date_precision: day
+  title: Molecular Glues Stabilize GPCR–GRK2 Interactions
+  journal: bioRxiv preprint
+  lead_author: Moore
+  authors: Madelyn Moore et al.
+  affiliation: Lauren Marie Slosky Laboratory, University of Minnesota
+  categories:
+  - stabilizers
+  links:
+  - label: Preprint
+    href: https://www.biorxiv.org/content/10.64898/2026.12.12.773549v1
+  why: Demonstrates that molecular glues can modulate GPCR signaling by stabilizing regulatory protein interactions rather than directly inhibiting receptor activity.
+  advance: Identification of a small molecule that stabilizes the NTSR1–GRK2 interaction, promoting β-arrestin recruitment, receptor internalization, and degradation.
+  tags:
+  - Molecular Glue
+  - NTSR1
+  - GRK2
+  - β-Arrestin
+- date: '2026-12-15'
+  date_precision: day
+  title: Predicting Oral Bioavailability of PROTAC Degraders
+  journal: Journal of Medicinal Chemistry
+  lead_author: Caron
+  authors: Giulia Caron and colleagues
+  affiliation: University of Turin
+  categories:
+  - clinical
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/acs.jmedchem.6c02467
+  why: 'Addresses a major challenge in degrader development: identifying physicochemical and molecular properties that support oral exposure.'
+  advance: Investigates multiple molecular and property-related parameters associated with oral bioavailability to inform degrader optimization.
+  tags:
+  - Oral Bioavailability
+  - PROTACs
+  - DMPK
+  - Molecular Properties
+- date: '2026-12-04'
+  date_precision: day
+  title: Small-Molecule LYTACs Enable Extracellular Protein Degradation
+  journal: Journal of the American Chemical Society
+  lead_author: Chen
+  authors: Xuankun (Katie) Chen et al.
+  affiliation: University of Wisconsin–Madison
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/jacs.6c22969
+  why: Expands targeted degradation to extracellular proteins that are inaccessible to conventional intracellular PROTACs.
+  advance: Small-molecule LYTACs recruit the asialoglycoprotein receptor (ASGPR) to promote lysosomal degradation of targets including PCSK9 and TNFα.
+  tags:
+  - LYTAC
+  - ASGPR
+  - PCSK9
+  - TNFα
+- date: '2026-12-02'
+  date_precision: day
+  title: Selective AKT1 Degradation Using an Allosteric VHL PROTAC
+  journal: Journal of Medicinal Chemistry
+  lead_author: Del Priore
+  authors: Isabella Del Priore, Oliwia Mruk, Ilaria Puoti et al.
+  affiliation: CeTPD Dundee
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/acs.jmedchem.6c02172
+  why: Highlights the potential of allosteric target binders to achieve selective degradation and potentially address resistance associated with orthosteric inhibitors.
+  advance: Development of a selective VHL-based AKT1 PROTAC using an allosteric rather than orthosteric AKT binder.
+  tags:
+  - AKT1
+  - VHL
+  - Allosteric Binder
+  - Selectivity
+- date: '2026-11-28'
+  date_precision: day
+  title: Z-TACs Enable Modular Degradation of Cell-Surface Proteins
+  journal: Nature Communications
+  lead_author: Zhou
+  authors: Dingjingyu Zhou et al.
+  affiliation: Xin Zhou Laboratory and Dana-Farber Cancer Institute collaborators
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s41467-026-79448-y
+  why: Introduces a modular strategy for targeting cell-surface proteins for degradation, expanding opportunities beyond conventional intracellular TPD.
+  advance: Z-TAC combines a TfR1-binding nanobody with an Fc-binding Z domain to facilitate degradation of cell-surface targets.
+  tags:
+  - Z-TAC
+  - TfR1
+  - Cell-Surface Proteins
+  - Modular Degradation
+- date: '2026-11-24'
+  date_precision: day
+  title: Targeted Degradation of ER Membrane Proteins Through p97/VCP
+  journal: Journal of Cell Biology
+  lead_author: Tomlinson
+  authors: Sydney Tomlinson et al.
+  affiliation: UC Berkeley
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://doi.org/10.1083/jcb.202604135
+  why: Expands the degradable proteome to endoplasmic reticulum membrane proteins, a challenging target class for conventional degraders.
+  advance: E3 ligase-mediated ubiquitination, including through CRBN, enables ER membrane protein degradation through subsequent p97/VCP-dependent extraction.
+  tags:
+  - ER Membrane Proteins
+  - CRBN
+  - p97/VCP
+  - Proteostasis
+- date: '2026-11-24'
+  date_precision: day
+  title: D2B Screening Reveals Unconventional BRD4 Degradation Mechanisms
+  journal: Journal of the American Chemical Society
+  lead_author: Gathmann
+  authors: Clara Gathmann et al.
+  affiliation: AbbVie and Scripps
+  categories:
+  - degraders
+  - novel-e3s
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/jacs.6c16183
+  - label: Preprint
+    href: https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15007022/v1
+  why: Demonstrates how unbiased bifunctional screening can reveal productive degrader mechanisms that may not be anticipated from conventional E3 recruiter design.
+  advance: Direct-to-biology screening from a BRD4-binding scaffold identifies degraders recruiting DCAF11, DCAF16, and SPOP through unconventional chemistry.
+  tags:
+  - D2B
+  - BRD4
+  - DCAF11
+  - DCAF16
+  - SPOP
+- date: '2026-11-24'
+  date_precision: day
+  title: Optimized FBXO31 Recruiters Enable Potent Targeted Degradation
+  journal: bioRxiv preprint
+  lead_author: Jin
+  authors: Xiaokang Jin, Chenlu Zhang et al.
+  affiliation: Northwestern University
+  categories:
+  - novel-e3s
+  links:
+  - label: Preprint
+    href: https://www.biorxiv.org/content/10.64898/2026.11.23.768409v1
+  why: Expands the utility of FBXO31 as an alternative E3 ligase for degrader development beyond established CRBN and VHL platforms.
+  advance: Optimization of FBXO31-binding recruiters enables nanomolar FKBP12 degradation, with demonstrated dependence on the SCF ubiquitin ligase complex.
+  tags:
+  - FBXO31
+  - FKBP12
+  - SCF Complex
+  - E3 Recruitment
+- date: '2026-11-14'
+  date_precision: day
+  title: Expanding Targeted Protein Degradation to the Golgi
+  journal: ChemBioChem
+  lead_author: Hellerschmied
+  authors: Doris Hellerschmied, Marta Artola and colleagues
+  affiliation: University of Duisburg-Essen and Leiden University
+  categories:
+  - structural
+  links:
+  - label: Perspective
+    href: https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cbic.70593
+  why: Highlights the Golgi apparatus as an emerging cellular compartment for targeted protein degradation, broadening the potential reach of TPD technologies.
+  advance: Perspective exploring strategies and opportunities for extending targeted degradation to Golgi-associated proteins.
+  tags:
+  - GolgiTAC
+  - Golgi Apparatus
+  - Organelle-Targeted Degradation
+- date: '2026-11-13'
+  date_precision: day
+  title: HER2-Targeted Delivery of Cyclin K Molecular Glue Degraders
+  journal: bioRxiv preprint
+  lead_author: Srdanovic
+  authors: Sofia Srdanovic et al.
+  affiliation: Imperial College London and EPFL
+  categories:
+  - clinical
+  links:
+  - label: Preprint
+    href: https://www.biorxiv.org/content/10.64898/2026.11.12.760175v1
+  why: Antibody-directed delivery offers a strategy to improve the tolerability and therapeutic selectivity of molecular glue degraders.
+  advance: HER2-targeted antibody conjugates deliver Cyclin K molecular glue degraders using traceless linker cleavage chemistry, with improved tolerability reported.
+  tags:
+  - Molecular Glue
+  - Cyclin K
+  - HER2
+  - Antibody Conjugates
+  - Targeted Delivery
 - date: '2026-10-29'
   date_precision: day
   title: Small-Molecule Stimulation of Native Substrate Degradation
@@ -29,6 +261,63 @@
   - Native Substrates
   - Proteostasis
   - Small-Molecule Degradation
+- date: '2026-10-26'
+  date_precision: day
+  title: Tissue-Specific PROTACs Through MAGEA11 Recruitment
+  journal: npj Drug Discovery
+  lead_author: Jacobsen
+  authors: Isabella Jacobsen, Gunda Georg et al.
+  affiliation: University of Minnesota
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s44386-026-00081-2
+  why: Demonstrates how restricted E3 ligase expression can provide an additional layer of tissue selectivity, potentially reducing unwanted degradation in healthy tissues.
+  advance: MAGEA11-recruiting PROTACs induce target degradation selectively in cells expressing the ligase, despite broader expression of the target protein.
+  tags:
+  - MAGEA11
+  - Tissue Selectivity
+  - PROTACs
+  - E3 Ligases
+- date: '2026-10-26'
+  date_precision: day
+  title: 'Allosteric Regulation of Cereblon: Implications for Induced Proximity'
+  journal: ACS Central Science
+  lead_author: Dippon
+  authors: Vanessa Dippon and Christina Woo
+  categories:
+  - structural
+  links:
+  - label: Perspective
+    href: https://pubs.acs.org/doi/10.1021/acscentsci.6c01187
+  why: Highlights how allosteric regulation of E3 ligases could provide new ways to control induced-proximity outcomes beyond conventional orthosteric ligand binding.
+  advance: Perspective examining the implications of a newly discovered CRBN allosteric pocket for controlling degradation and potentially other induced-proximity systems.
+  tags:
+  - CRBN
+  - Allostery
+  - E3 Regulation
+  - Induced Proximity
+- date: '2026-10-21'
+  date_precision: day
+  title: Humanized VHL and CRBN Mouse Models for Degrader Evaluation
+  journal: ACS Chemical Biology
+  lead_author: Dykhuizen
+  authors: Emily Dykhuizen et al.
+  affiliation: Purdue University
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/acschembio.6c00628
+  why: Addresses species-dependent differences in degrader activity that can complicate translation from human cellular systems to preclinical animal models.
+  advance: Humanized VHL and CRBN mouse models enable more representative evaluation of human degrader pharmacology, demonstrated using BRD9 degraders.
+  tags:
+  - Humanized Models
+  - VHL
+  - CRBN
+  - BRD9
+  - Preclinical Translation
 - date: '2026-10-15'
   date_precision: day
   title: Allosteric covalent inhibition of cereblon through cryptic cysteine targeting
@@ -49,6 +338,157 @@
   - Covalent Ligands
   - Chemoproteomics
   - Cryo-EM
+- date: '2026-09-30'
+  date_precision: day
+  title: RuPHOTACs Enable Light-Controlled Protein Degradation
+  journal: Nature Communications
+  lead_author: Glazer
+  authors: Edith Glazer and colleagues
+  affiliation: North Carolina State University
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s41467-026-78110-x
+  why: Introduces spatial and temporal control over targeted degradation, potentially enabling more precise modulation of protein abundance.
+  advance: Ruthenium-based photoactivated chimeras enable light-dependent activation of protein degradation.
+  tags:
+  - RuPHOTAC
+  - Photopharmacology
+  - Controlled Degradation
+- date: '2026-09-30'
+  date_precision: day
+  title: GTACs Enable Lysosomal Degradation of GPCRs
+  journal: Nature
+  lead_author: Rhee
+  authors: Kaitlin Rhee et al.
+  affiliation: Xin Zhou Laboratory, Dana-Farber Cancer Institute
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s41586-026-11088-0
+  why: Introduces a strategy for degrading GPCRs, a challenging target class for conventional intracellular degradation approaches.
+  advance: GPCR–TfR1 targeting chimeras (GTACs) use bispecific antibodies to recruit GPCRs to transferrin receptor 1, promoting endocytosis and lysosomal degradation.
+  tags:
+  - GTAC
+  - GPCR
+  - TfR1
+  - Lysosomal Degradation
+- date: '2026-09-09'
+  date_precision: day
+  title: ALK Fusion Protein Degradation Through CRBN Molecular Glues
+  journal: Nature
+  lead_author: Seyb
+  authors: Kathleen Seyb and colleagues
+  affiliation: Triana Biomedicines
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s41586-026-10998-3
+  why: Highlights the potential of molecular glue degraders to selectively target oncogenic fusion proteins, expanding therapeutic opportunities in precision oncology.
+  advance: Development of a CRBN-recruiting molecular glue degrader targeting ALK fusion proteins.
+  tags:
+  - ALK Fusion
+  - CRBN
+  - Molecular Glue
+  - Oncology
+- date: '2026-09-09'
+  date_precision: day
+  title: TAPAs Exploit Disease-Specific Protein Proximity
+  journal: Nature
+  lead_author: Malone
+  authors: Clare Malone et al.
+  affiliation: InduPro
+  categories:
+  - induced-proximity
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s41586-026-11003-7
+  why: Introduces a therapeutic strategy that exploits disease-associated spatial proximity, potentially enabling greater selectivity for diseased versus healthy cells.
+  advance: Tumour-associated proximity antigens (TAPAs) leverage disease-specific molecular proximity to enable therapeutic targeting, with a program already in clinical development.
+  tags:
+  - TAPA
+  - Tumour-Associated Proximity
+  - Spatial Biology
+  - Oncology
+- date: '2026-09-02'
+  date_precision: day
+  title: CRBN Molecular Glue Degradation of FIZ1
+  journal: Journal of the American Chemical Society
+  lead_author: An
+  authors: Heeseon An and colleagues
+  affiliation: MSKCC, GSK and UCLA
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/jacs.6c14185
+  why: Expands understanding of the structural features that enable CRBN-mediated molecular glue degradation of zinc-finger proteins.
+  advance: The compound 5-tBu-thalidomide promotes CRBN-dependent degradation of FIZ1 through a specific zinc finger, despite FIZ1 containing 11 zinc-finger domains.
+  tags:
+  - CRBN
+  - FIZ1
+  - Molecular Glue
+  - Zinc Fingers
+- date: '2026-09-01'
+  date_precision: day
+  title: Protein Stabilization and Synthesis Influence Degrader Activity
+  journal: Cell Chemical Biology
+  lead_author: Gudauskaite
+  authors: Evelina Gudauskaite et al.
+  affiliation: University of Edinburgh
+  categories:
+  - clinical
+  links:
+  - label: Paper
+    href: https://www.sciencedirect.com/science/article/pii/S245194562600293X
+  why: Highlights the importance of protein turnover and synthesis in determining the extent and durability of degrader-induced target depletion.
+  advance: Investigates how protein stabilization versus increased protein synthesis influences degrader activity and observed degradation outcomes.
+  tags:
+  - Protein Turnover
+  - Protein Synthesis
+  - Degrader Pharmacology
+  - Target Dynamics
+- date: '2026-09-01'
+  date_precision: day
+  title: Transcriptional Amplification Enables Sensitive and Multiplexed Degrader Screening
+  journal: Cell
+  lead_author: Gray
+  authors: Melissa Gray et al.
+  affiliation: Stanford University
+  categories:
+  - clinical
+  links:
+  - label: Paper
+    href: https://www.cell.com/cell/abstract/S0092-8674(26)00936-0
+  why: Introduces a potentially more sensitive approach for detecting degradation, enabling identification of weak or early degrader activity that conventional assays may miss.
+  advance: Development of transcription-based reporter measurements that amplify and multiplex degradation signals for screening across degrader modalities.
+  tags:
+  - Degrader Screening
+  - Transcriptional Reporters
+  - Signal Amplification
+  - Multiplexing
+- date: '2026-08-26'
+  date_precision: day
+  title: RiboTether Identifies RNA-Binding Effectors for Targeted RNA Destabilization
+  journal: bioRxiv preprint
+  lead_author: Su
+  authors: Xiaoxuan (Lexie) Su et al.
+  affiliation: UF Scripps
+  categories:
+  - induced-proximity
+  links:
+  - label: Preprint
+    href: https://www.biorxiv.org/content/10.64898/2026.08.25.746729v1
+  why: Provides a systematic strategy for identifying productive RNA-binding effectors, potentially accelerating the development of RNA-targeting chimeras.
+  advance: RiboTether enables unbiased evaluation of RNA-binding proteins for their ability to destabilize specific RNAs, informing future RiboTAC design.
+  tags:
+  - RiboTether
+  - RiboTAC
+  - RNA Degradation
+  - Effector Discovery
 - date: '2026-08-15'
   date_precision: month
   title: Safety Considerations for CRBN-Based Degraders
@@ -84,6 +524,26 @@
   - KRAS
   - Resistance
   - Oncology
+- date: '2026-08-05'
+  date_precision: day
+  title: Metabolic Activation Enables DCAF11-Mediated DDX18 Degradation
+  journal: Nature
+  lead_author: Wachter
+  authors: Franziska Wachter et al.
+  affiliation: Dana-Farber Cancer Institute
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://www.nature.com/articles/s41586-026-10873-1
+  why: Reveals that cellular metabolism can determine molecular glue activity, adding an important dimension to understanding degrader mechanism and cellular context dependence.
+  advance: A molecular glue acts as a prodrug requiring glutathione S-transferase-mediated glutathionylation before engaging DCAF11 and promoting DDX18 degradation.
+  tags:
+  - DCAF11
+  - DDX18
+  - Molecular Glue
+  - Prodrug Activation
+  - Glutathionylation
 - date: '2026-08-04'
   date_precision: day
   title: 'Molecular Glues: From Degradation to Functional Modulation'
@@ -102,6 +562,26 @@
   - Molecular Glue
   - Review
   - Functional Modulation
+- date: '2026-07-31'
+  date_precision: day
+  title: CRBN-Based Galectin-3 Degraders
+  journal: ACS Medicinal Chemistry Letters
+  lead_author: Regueiro-Ren
+  authors: Alicia Regueiro-Ren et al.
+  affiliation: Bristol Myers Squibb
+  categories:
+  - degraders
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/acsmedchemlett.6c00262
+  why: Expands targeted degradation to Galectin-3, a therapeutically relevant protein implicated in fibrosis and cancer.
+  advance: Development of CRBN-based Galectin-3 degraders with low-nanomolar potency and activity in lung fibroblasts and cancer cell lines.
+  tags:
+  - Galectin-3
+  - CRBN
+  - PROTACs
+  - Fibrosis
+  - Oncology
 - date: '2026-07-27'
   date_precision: day
   title: 'COUPLrs: Covalent Protein Ligators'
@@ -380,6 +860,25 @@
   - BacPROTAC
   - Infectious Disease
   - Bacterial Degradation
+- date: '2026-06-06'
+  date_precision: day
+  title: Clofibric Acid Reveals a New SYVN1 Recruiter for PROTAC Development
+  journal: ACS Medicinal Chemistry Letters
+  lead_author: Warren
+  authors: Julia Warren et al.
+  affiliation: Oregon Health & Science University
+  categories:
+  - novel-e3s
+  links:
+  - label: Paper
+    href: https://pubs.acs.org/doi/10.1021/acsmedchemlett.6c00223
+  why: Identifies an additional chemical starting point for recruiting an E3 ligase, expanding opportunities beyond established CRBN and VHL recruiters.
+  advance: Discovery that clofibric acid binds SYVN1 and can serve as a recruiting handle for PROTAC development.
+  tags:
+  - SYVN1
+  - E3 Recruitment
+  - Clofibric Acid
+  - PROTAC Design
 - date: '2026-06-01'
   date_precision: day
   title: Modeling Oral Bioavailability of Degraders
